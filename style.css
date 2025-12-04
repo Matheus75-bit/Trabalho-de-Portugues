@@ -1,0 +1,249 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #d84315 0%, #ff6f00 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #d84315;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .intro {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        .section {
+            margin: 30px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #fff3e0 0%, #ffccbc 100%);
+            border-radius: 15px;
+            border-left: 5px solid #d84315;
+        }
+
+        h2 {
+            color: #8d6e63;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #ff6f00;
+            font-size: 1.4em;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .exemplo {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 3px solid #ff6f00;
+        }
+
+        .exemplo strong {
+            color: #d84315;
+        }
+
+        .tabela {
+            width: 100%;
+            margin: 20px 0;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .tabela th {
+            background: #d84315;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .tabela td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .tabela tr:hover {
+            background: #fff3e0;
+        }
+
+        .btn-jogo {
+            display: block;
+            width: 300px;
+            margin: 40px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #d84315 0%, #ff6f00 100%);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.3em;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(216, 67, 21, 0.4);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-jogo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(216, 67, 21, 0.6);
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Página do Jogo */
+        .game-page {
+            display: none;
+        }
+
+        .game-container {
+            text-align: center;
+        }
+
+        .score {
+            font-size: 1.5em;
+            color: #d84315;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .question {
+            font-size: 1.4em;
+            color: #333;
+            margin: 30px 0;
+            padding: 20px;
+            background: #fff3e0;
+            border-radius: 15px;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .option-btn {
+            padding: 20px;
+            font-size: 1.2em;
+            background: white;
+            border: 3px solid #ff6f00;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .option-btn:hover:not(.correct):not(.incorrect) {
+            background: #ff6f00;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .option-btn.correct {
+            background: #4caf50 !important;
+            color: white !important;
+            border-color: #4caf50 !important;
+        }
+
+        .option-btn.incorrect {
+            background: #f44336 !important;
+            color: white !important;
+            border-color: #f44336 !important;
+        }
+
+        .btn-next {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 15px 30px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-next:hover {
+            background: #764ba2;
+            transform: translateY(-3px);
+        }
+
+        .feedback {
+            font-size: 1.3em;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .feedback.correct {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .feedback.incorrect {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #764ba2;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-voltar:hover {
+            background: #667eea;
+            transform: translateY(-3px);
+        }

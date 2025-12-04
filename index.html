@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigos Gramaticais</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js"></script>
+</head>
+<body>
+    <!-- Página Principal -->
+    <div class="container" id="mainPage">
+        <h1>Artigos Gramaticais</h1>
+        
+        <p class="intro">
+            Os artigos são palavras que antecedem os substantivos, indicando seu gênero (masculino ou feminino) e número (singular ou plural). Eles são essenciais para a construção de frases corretas em português!
+        </p>
+
+        <div class="section">
+            <h2>O que são Artigos?</h2>
+            <p>
+                Artigos são palavras que acompanham os substantivos, determinando-os ou indeterminando-os. Eles concordam em gênero e número com o substantivo que acompanham.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Tipos de Artigos</h2>
+            
+            <h3>1. Artigos Definidos</h3>
+            <p>
+                Os artigos definidos (<span class="highlight">o, a, os, as</span>) são usados para determinar um substantivo de forma precisa, referindo-se a algo específico e conhecido.
+            </p>
+            
+            <table class="tabela">
+                <tr>
+                    <th>Gênero/Número</th>
+                    <th>Artigo</th>
+                    <th>Exemplo</th>
+                </tr>
+                <tr>
+                    <td>Masculino Singular</td>
+                    <td><strong>o</strong></td>
+                    <td>o livro</td>
+                </tr>
+                <tr>
+                    <td>Feminino Singular</td>
+                    <td><strong>a</strong></td>
+                    <td>a casa</td>
+                </tr>
+                <tr>
+                    <td>Masculino Plural</td>
+                    <td><strong>os</strong></td>
+                    <td>os carros</td>
+                </tr>
+                <tr>
+                    <td>Feminino Plural</td>
+                    <td><strong>as</strong></td>
+                    <td>as flores</td>
+                </tr>
+            </table>
+
+            <div class="exemplo">
+                <strong>Exemplos em frases:</strong><br>
+                • <strong>O</strong> cachorro está latindo no quintal.<br>
+                • Comprei <strong>a</strong> revista que você recomendou.<br>
+                • <strong>Os</strong> alunos estudaram para a prova.<br>
+                • <strong>As</strong> crianças brincam no parque.
+            </div>
+
+            <h3>2. Artigos Indefinidos</h3>
+            <p>
+                Os artigos indefinidos (<span class="highlight">um, uma, uns, umas</span>) são usados para se referir a algo de forma vaga ou imprecisa, sem especificar exatamente de que se trata.
+            </p>
+            
+            <table class="tabela">
+                <tr>
+                    <th>Gênero/Número</th>
+                    <th>Artigo</th>
+                    <th>Exemplo</th>
+                </tr>
+                <tr>
+                    <td>Masculino Singular</td>
+                    <td><strong>um</strong></td>
+                    <td>um livro</td>
+                </tr>
+                <tr>
+                    <td>Feminino Singular</td>
+                    <td><strong>uma</strong></td>
+                    <td>uma casa</td>
+                </tr>
+                <tr>
+                    <td>Masculino Plural</td>
+                    <td><strong>uns</strong></td>
+                    <td>uns carros</td>
+                </tr>
+                <tr>
+                    <td>Feminino Plural</td>
+                    <td><strong>umas</strong></td>
+                    <td>umas flores</td>
+                </tr>
+            </table>
+
+            <div class="exemplo">
+                <strong>Exemplos em frases:</strong><br>
+                • Preciso comprar <strong>um</strong> celular novo.<br>
+                • Vi <strong>uma</strong> estrela cadente ontem.<br>
+                • Encontrei <strong>uns</strong> documentos antigos no sótão.<br>
+                • Comprei <strong>umas</strong> frutas na feira.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Quando usar cada tipo?</h2>
+            <p>
+                <strong>Use artigos DEFINIDOS quando:</strong><br>
+                • Você já mencionou o substantivo antes<br>
+                • O substantivo é único ou conhecido<br>
+                • Quer se referir a algo específico
+            </p>
+            <div class="exemplo">
+                Exemplo: "Comprei um livro. <strong>O</strong> livro é muito interessante."
+            </div>
+            
+            <p style="margin-top: 20px;">
+                <strong>Use artigos INDEFINIDOS quando:</strong><br>
+                • Menciona algo pela primeira vez<br>
+                • Não quer especificar qual é<br>
+                • Fala de algo genérico
+            </p>
+            <div class="exemplo">
+                Exemplo: "Preciso comprar <strong>um</strong> presente para minha mãe."
+            </div>
+        </div>
+
+        <button class="btn-jogo" onclick="goToGame()">
+            🎮 Jogar o Quiz dos Artigos!
+        </button>
+    </div>
+
+    <!-- Página do Jogo -->
+    <div class="container game-page" id="gamePage">
+        <div class="game-container">
+            <h1>🎮 Quiz dos Artigos</h1>
+            <p class="intro">Complete as frases com o artigo correto!</p>
+            
+            <div class="score">Pontuação: <span id="score">0</span> / <span id="total">0</span></div>
+            
+            <div class="question" id="question"></div>
+            
+            <div class="options" id="options"></div>
+            
+            <div class="feedback" id="feedback" style="display: none;"></div>
+            
+            <button class="btn-next" id="nextBtn" onclick="nextQuestion()" style="display: none;">
+                Próxima Pergunta →
+            </button>
+            
+            <button class="btn-voltar" onclick="goToMain()">← Voltar para a Explicação</button>
+        </div>
+    </div>
+</body>
+</html>
